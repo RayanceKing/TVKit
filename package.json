@@ -2,7 +2,7 @@
 	"name": "@nsringo/tv",
 	"organizationName": " iRingo",
 	"displayName": " iRingo: 📺 TV app",
-	"description": "全面自定义「TV app」功能",
+	"description": "自定义「TV app」标签栏与栏目入口的翻译",
 	"homepage": "https://NSRingo.github.io/guide/apple-tv",
 	"openUrl": "http://boxjs.com/#/app/iRingo.TV",
 	"icon": "https://developer.apple.com/assets/elements/icons/apple-tv/apple-tv-128x128.png",
